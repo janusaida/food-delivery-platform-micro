@@ -11,7 +11,7 @@ spring:
 
     username: root
 
-    password: Uday@123
+    password: Janu@123
 
   jpa:
     hibernate:
